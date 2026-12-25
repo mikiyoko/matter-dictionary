@@ -493,7 +493,7 @@
       "帰宅通知",
       "防犯"
     ],
-    "notes": "Boolean StateクラスターでTrue（開）/False（閉）を報告。"
+    "notes": "Boolean StateクラスターでTrue（閉）/False（開）を報告。"
   },
   {
     "id": "occupancy-sensor",
