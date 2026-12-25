@@ -256,6 +256,7 @@ header {
 .modal-body { padding: 6px 26px 26px; }
 .modal-icon { font-size: 44px; margin-bottom: 6px; }
 .modal-title { font-size: 21px; font-weight: 700; margin-bottom: 3px; }
+.spec-line { font-size: 11px; color: var(--dim); margin-bottom: 8px; }
 .modal-id { font-family: 'Space Mono', monospace; font-size: 11px; color: var(--dim); margin-bottom: 6px; }
 .modal-desc { color: var(--muted); font-size: 14px; margin-bottom: 18px; }
 .modal-section { margin-bottom: 18px; }
@@ -523,6 +524,8 @@ Promise.all([
       // 対応製品セクションが空のままなので、開いていれば描画し直す。
       if (currentOpenDeviceId && document.getElementById("overlay").classList.contains("open")) {
         window.openDeviceModal(currentOpenDeviceId);
+      } else if (currentOpenClusterId && document.getElementById("overlay").classList.contains("open")) {
+        window.openClusterModal(currentOpenClusterId);
       }
     })
     .catch(function(){});
@@ -542,6 +545,10 @@ var searchQuery = "";
 var openClusterRowId = null;
 // 現在開いているデバイスタイプモーダルのID（製品データ後着時の再描画に使う。デバイス以外を開いている時は null）
 var currentOpenDeviceId = null;
+// 現在開いているクラスターモーダルのID（同上）
+var currentOpenClusterId = null;
+// data/clusters.json・deviceTypes.json が準拠する仕様の版。仕様を更新したらここを直す
+var SPEC_VERSION = 'Matter 1.6';
 
 function toggleLearnMenu(e) {
   e.stopPropagation();
@@ -979,11 +986,59 @@ function buildChain(device) {
   return chain;
 }
 
+// 「仕様の版」と「この項目の最終更新日」の1行
+function buildSpecLine(item) {
+  if (!item.updatedAt) return '';
+  var p = item.updatedAt.split('-').map(Number);
+  return '<div class="spec-line">' + (currentLang === 'en'
+    ? 'Spec: ' + SPEC_VERSION + ' · Entry updated: ' + item.updatedAt
+    : '仕様の版：' + SPEC_VERSION + '｜この項目の更新：' + p[0] + '年' + p[1] + '月' + p[2] + '日') + '</div>';
+}
+
+// クラスターに対応する製品。認証情報に「サーバー（機能を持つ側）」として載っているものだけを数え、
+// 日本で取り扱いのある製品を先に出す
+function buildClusterProductsHtml(cl) {
+  var cid = cl.clusterId.toLowerCase();
+  var list = (window.ALL_PRODUCTS || []).filter(function(p) {
+    return (p.supportedClusters || []).some(function(s) {
+      var roles = s.roles && s.roles.length ? s.roles : [s.role];
+      return String(s.id).toLowerCase() === cid && roles.indexOf('server') >= 0;
+    });
+  });
+  if (!list.length) return '';
+  var en = currentLang === 'en';
+  var jp = list.filter(function(p){ return p.japanStatus === 'active'; });
+  var url = 'products.html?cluster=' + encodeURIComponent(cl.clusterId);
+  var cards = jp.slice(0, 6).map(function(p) {
+    var name = escHtml((en ? (p.nameEn || p.nameJa) : (p.nameJa || p.nameEn)) || '');
+    return '<a class="prod-ref" href="products.html?product=' + encodeURIComponent(p.id) + '" target="_blank" rel="noopener" style="text-decoration:none" title="' + name + '">' +
+      '<span class="prod-ref-dot" style="background:var(--accent)"></span>' +
+      '<span class="prod-ref-name">' + (p.maker && name.toLowerCase().indexOf(p.maker.toLowerCase()) !== 0 ? escHtml(p.maker) + ' ' : '') + name + '</span></a>';
+  }).join('');
+  var link = function(href, label) {
+    return '<a href="' + href + '" target="_blank" rel="noopener" class="prod-ref-more" style="display:inline-block;font-size:11px;color:var(--accent2);text-decoration:none;padding:4px 12px 4px 0">' + label + '</a>';
+  };
+  return '<div class="modal-section" id="clusterProducts"><div class="modal-section-title">' +
+    (en ? 'Products available in Japan (' + jp.length + ')' : '日本で取り扱いのある対応製品（' + jp.length + '件）') + '</div>' +
+    (jp.length ? '<div class="prod-refs">' + cards + '</div>'
+      : '<div style="font-size:12px;color:var(--dim)">' + (en ? 'None confirmed yet.' : '確認できている製品はまだありません。') + '</div>') +
+    (jp.length ? link(url + '&jp=active', en ? 'View all available in Japan →' : '日本で取り扱いのある製品をすべて見る →') : '') +
+    link(url, en ? 'Include overseas products (' + list.length + ') →' : '海外の製品も含めて見る（' + list.length + '件）→') +
+    '<div style="font-size:11px;color:var(--muted);margin-top:4px">' + (en
+      ? 'Based on certification data. Products whose cluster data is not registered yet are not listed.'
+      : '認証情報をもとにしています。クラスター情報が未登録の製品は出ません。') + '</div></div>';
+}
+
+function escHtml(s) {
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
 function openDeviceModal(deviceId) {
   var d = DEVICE_TYPES.find(function(x){ return x.id === deviceId; });
   if (!d) return;
   openClusterRowId = null;
   currentOpenDeviceId = deviceId;
+  currentOpenClusterId = null;
 
   var chain = buildChain(d);
   var chainHtml = '';
@@ -1052,6 +1107,7 @@ function openDeviceModal(deviceId) {
     '<div class="modal-icon">' + d.icon + '</div>' +
     '<div class="modal-title">' + t(d) + ' <button class="fav-btn modal-fav' + (isFav('devices', d.id) ? ' on' : '') + '" data-favtype="devices" data-favid="' + d.id + '" type="button" aria-label="お気に入り">★</button></div>' +
     '<div class="modal-id">' + d.name + ' · Device Type ID: ' + d.deviceTypeId + '</div>' +
+    buildSpecLine(d) +
     '<div class="modal-desc">' + d.description + '</div>' +
     chainHtml +
     '<div class="modal-section"><div class="modal-section-title">' + (currentLang === 'en' ? 'Cluster Requirements (click to expand)' : 'クラスター要件（クリックで詳細展開）') + '</div>' +
@@ -1090,6 +1146,7 @@ function openClusterModal(clusterId) {
   var cl = CLUSTERS.find(function(c){ return c.id === clusterId; });
   if (!cl) return;
   currentOpenDeviceId = null;
+  currentOpenClusterId = clusterId;
 
   var usedIn = DEVICE_TYPES.filter(function(d) {
     return (d.req||[]).indexOf(cl.id) >= 0 || (d.opt||[]).indexOf(cl.id) >= 0;
@@ -1106,9 +1163,11 @@ function openClusterModal(clusterId) {
       '<div><div class="modal-title">' + t(cl) + ' <button class="fav-btn modal-fav' + (isFav('clusters', cl.id) ? ' on' : '') + '" data-favtype="clusters" data-favid="' + cl.id + '" type="button" aria-label="お気に入り">★</button></div>' +
       '<div class="modal-id">' + cl.name + ' · Cluster ID: ' + cl.clusterId + '</div></div>' +
     '</div>' +
+    buildSpecLine(cl) +
     '<div class="modal-desc">' + cl.description + '</div>' +
     buildClusterDetailHtml(cl) +
-    (usedIn.length > 0 ? '<div class="modal-section"><div class="modal-section-title">' + (currentLang === 'en' ? 'Used by Device Types' : 'このクラスターを使うデバイスタイプ') + '</div><div class="device-refs">' + devRefsHtml + '</div></div>' : '');
+    (usedIn.length > 0 ? '<div class="modal-section"><div class="modal-section-title">' + (currentLang === 'en' ? 'Used by Device Types' : 'このクラスターを使うデバイスタイプ') + '</div><div class="device-refs">' + devRefsHtml + '</div></div>' : '') +
+    buildClusterProductsHtml(cl);
 
   document.querySelectorAll('.dev-ref').forEach(function(el) {
     el.addEventListener('click', function() {
@@ -1143,6 +1202,7 @@ function buildClusterDetailHtml(cl) {
 function closeModal() {
   document.getElementById("overlay").classList.remove("open");
   currentOpenDeviceId = null;
+  currentOpenClusterId = null;
   if (window.location.search) {
     window.history.replaceState({}, '', window.location.pathname);
   }

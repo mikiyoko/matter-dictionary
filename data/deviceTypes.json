@@ -22,7 +22,8 @@
       "シンプル",
       "スイッチ"
     ],
-    "notes": "最もシンプルな照明タイプ。スマートスイッチで既存照明をオン/オフするだけなら十分。"
+    "notes": "最もシンプルな照明タイプ。スマートスイッチで既存照明をオン/オフするだけなら十分。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "dimmable-light",
@@ -51,7 +52,8 @@
       "明るさ",
       "ディマー"
     ],
-    "notes": "Level Controlクラスターが必須。調光カーブは対数曲線推奨（人の目の特性に合わせるため）。"
+    "notes": "Level Controlクラスターが必須。調光カーブは対数曲線推奨（人の目の特性に合わせるため）。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "color-temperature-light",
@@ -86,7 +88,8 @@
       "電球色",
       "昼光色"
     ],
-    "notes": "2700K（電球色・就寝前）から6500K（昼光色・朝の目覚め）を自動制御することで体内時計に合わせた照明環境が作れます。Apple Homeの「適応照明」機能はこの仕様に基づいています。"
+    "notes": "2700K（電球色・就寝前）から6500K（昼光色・朝の目覚め）を自動制御することで体内時計に合わせた照明環境が作れます。Apple Homeの「適応照明」機能はこの仕様に基づいています。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "extended-color-light",
@@ -119,7 +122,8 @@
       "サーカディアン",
       "アンビエント"
     ],
-    "notes": "色温度調整照明の全機能に加え、任意の色（赤・緑・青など）も表現可能。ゲーミング・パーティー演出・シアタールームなどに活用。"
+    "notes": "色温度調整照明の全機能に加え、任意の色（赤・緑・青など）も表現可能。ゲーミング・パーティー演出・シアタールームなどに活用。",
+    "updatedAt": "2026-03-14"
   },
   {
     "id": "on-off-plugin",
@@ -145,7 +149,8 @@
       "スマートプラグ",
       "電源管理"
     ],
-    "notes": "Meross・TP-Link Tapo等のスマートプラグに対応するタイプ。差し込むだけで既存の家電をスマート化できます。"
+    "notes": "Meross・TP-Link Tapo等のスマートプラグに対応するタイプ。差し込むだけで既存の家電をスマート化できます。",
+    "updatedAt": "2026-03-14"
   },
   {
     "id": "dimmable-plugin",
@@ -173,7 +178,8 @@
       "調光",
       "スマートプラグ"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-14"
   },
   {
     "id": "mounted-on-off",
@@ -198,7 +204,8 @@
       "固定設置",
       "スマートスイッチ"
     ],
-    "notes": "Matter 1.4以前の壁付けスイッチはOn/Off Plug-in Unitとして登録されていた。v1.4以降はこのタイプが推奨。工事が必要になる場合があります。"
+    "notes": "Matter 1.4以前の壁付けスイッチはOn/Off Plug-in Unitとして登録されていた。v1.4以降はこのタイプが推奨。工事が必要になる場合があります。",
+    "updatedAt": "2026-03-14"
   },
   {
     "id": "mounted-dimmable",
@@ -226,7 +233,8 @@
       "調光",
       "固定設置"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-14"
   },
   {
     "id": "pump",
@@ -256,7 +264,8 @@
       "循環",
       "散水"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "water-valve",
@@ -280,7 +289,8 @@
       "止水",
       "散水"
     ],
-    "notes": "水漏れ検知センサーと組み合わせることで、漏水を検知したら自動的に水を止めるシステムが作れます。"
+    "notes": "水漏れ検知センサーと組み合わせることで、漏水を検知したら自動的に水を止めるシステムが作れます。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "irrigation-system",
@@ -303,7 +313,8 @@
       "水やり",
       "自動"
     ],
-    "notes": "雨センサーと組み合わせて「雨の日は散水しない」設定も可能。"
+    "notes": "雨センサーと組み合わせて「雨の日は散水しない」設定も可能。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "on-off-switch",
@@ -328,7 +339,8 @@
       "コントローラー",
       "照明"
     ],
-    "notes": "このデバイスは「制御する側」。バインディング（Binding）で照明デバイスと紐付けます。"
+    "notes": "このデバイスは「制御する側」。バインディング（Binding）で照明デバイスと紐付けます。",
+    "updatedAt": "2026-03-14"
   },
   {
     "id": "dimmer-switch",
@@ -358,7 +370,8 @@
       "調光",
       "コントローラー"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-14"
   },
   {
     "id": "color-dimmer-switch",
@@ -398,7 +411,8 @@
       "色温度",
       "コントローラー"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-14"
   },
   {
     "id": "generic-switch",
@@ -420,7 +434,8 @@
       "汎用",
       "スマートボタン"
     ],
-    "notes": "ラッチ型（トグル）とモーメンタリ型（押している間だけ）の両方に対応。Aqara Button・IKEA Tradfri Remoteなどがこのタイプ。"
+    "notes": "ラッチ型（トグル）とモーメンタリ型（押している間だけ）の両方に対応。Aqara Button・IKEA Tradfri Remoteなどがこのタイプ。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "control-bridge",
@@ -439,7 +454,8 @@
       "コントローラー",
       "一元管理"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "pump-controller",
@@ -468,7 +484,8 @@
       "コントローラー",
       "給水"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "contact-sensor",
@@ -493,7 +510,8 @@
       "帰宅通知",
       "防犯"
     ],
-    "notes": "Boolean StateクラスターでTrue（閉）/False（開）を報告。"
+    "notes": "Boolean StateクラスターでTrue（閉）/False（開）を報告。",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "occupancy-sensor",
@@ -517,7 +535,8 @@
       "自動照明",
       "省エネ"
     ],
-    "notes": "PIR（赤外線）方式が一般的。照明の消し忘れ防止や不在時の空調を止める自動化に活用。"
+    "notes": "PIR（赤外線）方式が一般的。照明の消し忘れ防止や不在時の空調を止める自動化に活用。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "temperature-sensor",
@@ -540,7 +559,8 @@
       "熱中症",
       "エアコン"
     ],
-    "notes": "サーモスタットと組み合わせて精密な空調制御が可能。"
+    "notes": "サーモスタットと組み合わせて精密な空調制御が可能。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "humidity-sensor",
@@ -562,7 +582,8 @@
       "乾燥",
       "加湿器"
     ],
-    "notes": "湿度センサーだけでなく温度センサーを内蔵する製品が多い（例：Aqara TH Sensor）。"
+    "notes": "湿度センサーだけでなく温度センサーを内蔵する製品が多い（例：Aqara TH Sensor）。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "light-sensor",
@@ -585,7 +606,8 @@
       "カーテン",
       "自動照明"
     ],
-    "notes": "外が暗くなったらカーテンを閉める、夕方になったら玄関灯を点けるなどの自動化トリガーとして活用。"
+    "notes": "外が暗くなったらカーテンを閉める、夕方になったら玄関灯を点けるなどの自動化トリガーとして活用。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "pressure-sensor",
@@ -606,7 +628,8 @@
       "圧力",
       "天気"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "flow-sensor",
@@ -628,7 +651,8 @@
       "節水",
       "漏水"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "on-off-sensor",
@@ -654,7 +678,8 @@
       "稼働状態",
       "検知"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "smoke-co-alarm-dev",
@@ -680,7 +705,8 @@
       "火災",
       "安全"
     ],
-    "notes": "セルフテスト機能・バッテリー警告・耐用年数終了通知がスマートフォンに届く。"
+    "notes": "セルフテスト機能・バッテリー警告・耐用年数終了通知がスマートフォンに届く。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "air-quality-sensor",
@@ -707,7 +733,8 @@
       "空気清浄機",
       "換気"
     ],
-    "notes": "空気が悪くなったら空気清浄機を自動でオンにするオートメーションが人気。"
+    "notes": "空気が悪くなったら空気清浄機を自動でオンにするオートメーションが人気。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "water-freeze-detector",
@@ -731,7 +758,8 @@
       "寒冷地",
       "水道"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "water-leak-detector",
@@ -755,7 +783,8 @@
       "キッチン",
       "洗面所"
     ],
-    "notes": "Water Valveと組み合わせることで漏水検知→自動止水が実現。"
+    "notes": "Water Valveと組み合わせることで漏水検知→自動止水が実現。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "rain-sensor",
@@ -779,7 +808,8 @@
       "窓",
       "洗濯"
     ],
-    "notes": "散水システムと組み合わせて「雨が降ったら自動的に散水を止める」用途が典型的な活用法。"
+    "notes": "散水システムと組み合わせて「雨が降ったら自動的に散水を止める」用途が典型的な活用法。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "soil-sensor",
@@ -803,7 +833,8 @@
       "ガーデニング",
       "農業"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "door-lock-dev",
@@ -828,7 +859,8 @@
       "デジタルキー",
       "玄関"
     ],
-    "notes": "iPhoneウォレットでドアを開けるAliro規格にも対応（製品次第）。"
+    "notes": "iPhoneウォレットでドアを開けるAliro規格にも対応（製品次第）。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "door-lock-controller",
@@ -853,7 +885,8 @@
       "リモート",
       "玄関"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-14"
   },
   {
     "id": "window-covering-dev",
@@ -876,7 +909,8 @@
       "日射",
       "採光"
     ],
-    "notes": "日の出・日の入りのタイミングでブラインドを自動開閉させるオートメーションが人気。"
+    "notes": "日の出・日の入りのタイミングでブラインドを自動開閉させるオートメーションが人気。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "window-covering-controller",
@@ -899,7 +933,8 @@
       "コントローラー",
       "リモート"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-14"
   },
   {
     "id": "closure",
@@ -922,7 +957,8 @@
       "ゲート",
       "v1.5新規"
     ],
-    "notes": "Matter 1.5で新しく追加されたデバイスタイプ。ガレージシャッターなど複雑な構造にも対応。"
+    "notes": "Matter 1.5で新しく追加されたデバイスタイプ。ガレージシャッターなど複雑な構造にも対応。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "closure-panel",
@@ -942,7 +978,8 @@
       "可動部",
       "v1.5新規"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "closure-controller",
@@ -965,7 +1002,8 @@
       "コントローラー",
       "v1.5新規"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "thermostat-dev",
@@ -987,7 +1025,8 @@
       "省エネ",
       "HVAC"
     ],
-    "notes": "在室時・不在時で設定温度を変えることで省エネに。"
+    "notes": "在室時・不在時で設定温度を変えることで省エネに。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "thermostat-controller",
@@ -1022,7 +1061,8 @@
       "空調",
       "HVAC"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-14"
   },
   {
     "id": "fan-dev",
@@ -1045,7 +1085,8 @@
       "首振り",
       "HVAC"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "air-purifier",
@@ -1072,7 +1113,8 @@
       "空気質",
       "自動運転"
     ],
-    "notes": "空気質センサーと連携して、空気が悪化したら自動で強運転にするオートメーションが実現できます。"
+    "notes": "空気質センサーと連携して、空気が悪化したら自動で強運転にするオートメーションが実現できます。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "room-air-conditioner",
@@ -1101,7 +1143,8 @@
       "空調",
       "温度制御"
     ],
-    "notes": "在室センサーと組み合わせて不在時に自動オフが可能。"
+    "notes": "在室センサーと組み合わせて不在時に自動オフが可能。",
+    "updatedAt": "2026-03-14"
   },
   {
     "id": "heat-pump",
@@ -1128,7 +1171,8 @@
       "深夜電力",
       "太陽光"
     ],
-    "notes": "サーモスタットクラスターが必須。Device Energy Management（任意）と連携することで、電力料金の安い時間帯や太陽光余剰電力を使った省エネ沸き上げ制御が可能。エコキュート等のヒートポンプ給湯機が代表的な製品。"
+    "notes": "サーモスタットクラスターが必須。Device Energy Management（任意）と連携することで、電力料金の安い時間帯や太陽光余剰電力を使った省エネ沸き上げ制御が可能。エコキュート等のヒートポンプ給湯機が代表的な製品。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "refrigerator",
@@ -1149,7 +1193,8 @@
       "冷凍庫",
       "温度管理"
     ],
-    "notes": "冷蔵室・冷凍室・製氷室を子エンドポイントとして持つ階層構造で定義。"
+    "notes": "冷蔵室・冷凍室・製氷室を子エンドポイントとして持つ階層構造で定義。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "temperature-controlled-cabinet",
@@ -1171,7 +1216,8 @@
       "ワインセラー",
       "保管庫"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "laundry-washer",
@@ -1197,7 +1243,8 @@
       "洗濯完了通知",
       "モード管理"
     ],
-    "notes": "洗濯完了時にOperationCompletionイベントが発生し、スマートフォンへの通知が可能になります。"
+    "notes": "洗濯完了時にOperationCompletionイベントが発生し、スマートフォンへの通知が可能になります。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "dishwasher",
@@ -1223,7 +1270,8 @@
       "食器洗い",
       "洗浄完了通知"
     ],
-    "notes": "深夜の安い電力時間帯に合わせた稼働スケジュールも設定可能。"
+    "notes": "深夜の安い電力時間帯に合わせた稼働スケジュールも設定可能。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "laundry-dryer",
@@ -1249,7 +1297,8 @@
       "衣類",
       "乾燥完了通知"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "cook-surface",
@@ -1272,7 +1321,8 @@
       "調理",
       "電磁調理器"
     ],
-    "notes": "クックトップ（Cooktop）の子デバイスとして構成されることが多い。"
+    "notes": "クックトップ（Cooktop）の子デバイスとして構成されることが多い。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "cooktop",
@@ -1295,7 +1345,8 @@
       "コンロ",
       "調理台"
     ],
-    "notes": "複数のCook Surface（バーナー面）を子エンドポイントとして持つ構成。"
+    "notes": "複数のCook Surface（バーナー面）を子エンドポイントとして持つ構成。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "microwave-oven",
@@ -1320,7 +1371,8 @@
       "調理",
       "出力設定"
     ],
-    "notes": "Microwave Oven Controlクラスターで調理時間・出力（W）を設定して調理を開始できます。"
+    "notes": "Microwave Oven Controlクラスターで調理時間・出力（W）を設定して調理を開始できます。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "extractor-hood",
@@ -1342,7 +1394,8 @@
       "キッチン",
       "換気"
     ],
-    "notes": "コンロの使用を検知して自動でレンジフードを動かすオートメーションが便利。"
+    "notes": "コンロの使用を検知して自動でレンジフードを動かすオートメーションが便利。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "oven",
@@ -1363,7 +1416,8 @@
       "焼き菓子",
       "調理家電"
     ],
-    "notes": "予熱完了通知をスマートフォンで受け取れます。"
+    "notes": "予熱完了通知をスマートフォンで受け取れます。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "robotic-vacuum",
@@ -1387,7 +1441,8 @@
       "自動掃除",
       "帰宅前掃除"
     ],
-    "notes": "「外出中に掃除して帰宅前にドックに戻る」オートメーションが作れます。"
+    "notes": "「外出中に掃除して帰宅前にドックに戻る」オートメーションが作れます。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "evse",
@@ -1412,7 +1467,8 @@
       "スマートチャージ",
       "省エネ"
     ],
-    "notes": "「太陽光発電の余剰電力でEVを充電する」スマートチャージが実現。"
+    "notes": "「太陽光発電の余剰電力でEVを充電する」スマートチャージが実現。",
+    "updatedAt": "2026-03-24"
   },
   {
     "id": "water-heater",
@@ -1437,7 +1493,8 @@
       "省エネ",
       "深夜電力"
     ],
-    "notes": "深夜電力の安い時間帯に沸き上げるスマートスケジュールや、太陽光余剰電力での昼間沸き上げ制御が可能。"
+    "notes": "深夜電力の安い時間帯に沸き上げるスマートスケジュールや、太陽光余剰電力での昼間沸き上げ制御が可能。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "solar-power",
@@ -1458,7 +1515,8 @@
       "売電",
       "省エネ"
     ],
-    "notes": "発電量に応じて家電の動作タイミングを最適化できます。"
+    "notes": "発電量に応じて家電の動作タイミングを最適化できます。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "battery-storage",
@@ -1479,7 +1537,8 @@
       "エネルギー管理",
       "停電対策"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "electrical-sensor",
@@ -1504,7 +1563,8 @@
       "省エネ",
       "見える化"
     ],
-    "notes": "分電盤に設置して家全体の電力消費を把握したり、特定回路の消費を個別に計測できます。"
+    "notes": "分電盤に設置して家全体の電力消費を把握したり、特定回路の消費を個別に計測できます。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "electrical-meter",
@@ -1526,7 +1586,8 @@
       "電力量",
       "計測"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-14"
   },
   {
     "id": "electrical-utility-meter",
@@ -1549,7 +1610,8 @@
       "売電",
       "買電"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-14"
   },
   {
     "id": "meter-reference-point",
@@ -1571,7 +1633,8 @@
       "分電盤",
       "電力管理"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-14"
   },
   {
     "id": "electrical-energy-tariff",
@@ -1593,7 +1656,8 @@
       "時間帯",
       "コスト最適化"
     ],
-    "notes": "EV充電器や給湯器と連携して「料金が安い時間帯だけ稼働する」制御の基盤となります。"
+    "notes": "EV充電器や給湯器と連携して「料金が安い時間帯だけ稼働する」制御の基盤となります。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "camera",
@@ -1625,7 +1689,8 @@
       "リアルタイム映像",
       "v1.5新規"
     ],
-    "notes": "Matter 1.5でカメラが正式対応。TLS証明書とNTP時刻同期が必須要件。"
+    "notes": "Matter 1.5でカメラが正式対応。TLS証明書とNTP時刻同期が必須要件。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "video-doorbell",
@@ -1652,7 +1717,8 @@
       "来客通知",
       "v1.5新規"
     ],
-    "notes": "来客がベルを押すとスマートフォンに通知が届き、映像を確認しながら会話できます。"
+    "notes": "来客がベルを押すとスマートフォンに通知が届き、映像を確認しながら会話できます。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "floodlight-camera",
@@ -1683,7 +1749,8 @@
       "人感照明",
       "v1.5新規"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "snapshot-camera",
@@ -1709,7 +1776,8 @@
       "セキュリティ",
       "v1.5新規"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "camera-controller",
@@ -1737,7 +1805,8 @@
       "NVR",
       "v1.5新規"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "intercom",
@@ -1760,7 +1829,8 @@
       "マンション",
       "v1.5新規"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "audio-doorbell",
@@ -1789,7 +1859,8 @@
       "来客通知",
       "v1.5新規"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "doorbell",
@@ -1810,7 +1881,8 @@
       "来客通知",
       "v1.5新規"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "chime",
@@ -1833,7 +1905,8 @@
       "来客通知",
       "v1.5新規"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "basic-video-player",
@@ -1862,7 +1935,8 @@
       "プレーヤー",
       "シンプル"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "casting-video-player",
@@ -1895,7 +1969,8 @@
       "メディア",
       "キャスト"
     ],
-    "notes": "Apple TV・Google TV・Amazon Fire TVなどがこのタイプ。"
+    "notes": "Apple TV・Google TV・Amazon Fire TVなどがこのタイプ。",
+    "updatedAt": "2026-03-14"
   },
   {
     "id": "casting-video-client",
@@ -1933,7 +2008,8 @@
       "タブレット",
       "メディア"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-14"
   },
   {
     "id": "speaker",
@@ -1955,7 +2031,8 @@
       "HomePod",
       "Amazon Echo"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "content-app",
@@ -1985,7 +2062,8 @@
       "YouTube",
       "スマートTV"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "video-remote-control",
@@ -2025,7 +2103,8 @@
       "メディア",
       "コントローラー"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-14"
   },
   {
     "id": "mode-select",
@@ -2045,7 +2124,8 @@
       "汎用",
       "シーン"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "bridged-node",
@@ -2064,7 +2144,8 @@
       "橋渡し",
       "レガシー機器"
     ],
-    "notes": "既存のZigbee機器をMatter化できるブリッジ（例：Hue Bridge・Aqara Hub M2）がこのデバイスタイプを使います。"
+    "notes": "既存のZigbee機器をMatter化できるブリッジ（例：Hue Bridge・Aqara Hub M2）がこのデバイスタイプを使います。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "aggregator",
@@ -2083,7 +2164,8 @@
       "アグリゲーター",
       "スマートホームハブ"
     ],
-    "notes": "HomePod・Apple TV・Alexa・Google Nestなどのスマートホームハブがこのタイプに相当します。"
+    "notes": "HomePod・Apple TV・Alexa・Google Nestなどのスマートホームハブがこのタイプに相当します。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "thread-border-router",
@@ -2112,7 +2194,8 @@
       "ネットワーク",
       "インフラ"
     ],
-    "notes": "Apple製品ではHomePod mini / HomePod / Apple TV 4KがThreadボーダールーターになれます。"
+    "notes": "Apple製品ではHomePod mini / HomePod / Apple TV 4KがThreadボーダールーターになれます。",
+    "updatedAt": "2026-03-14"
   },
   {
     "id": "network-infrastructure-manager",
@@ -2134,7 +2217,8 @@
       "管理",
       "Fabric"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "root-node",
@@ -2154,7 +2238,8 @@
       "システム",
       "インフラ"
     ],
-    "notes": "エンドユーザーが意識することはないが、すべてのMatterデバイスに内部的に存在する必須ノード。"
+    "notes": "エンドユーザーが意識することはないが、すべてのMatterデバイスに内部的に存在する必須ノード。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "power-source",
@@ -2172,7 +2257,8 @@
       "充電",
       "電力"
     ],
-    "notes": "バッテリー駆動のセンサーなどに内包されており、残量をアプリで確認できる機能の基盤となっています。"
+    "notes": "バッテリー駆動のセンサーなどに内包されており、残量をアプリで確認できる機能の基盤となっています。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "ota-requestor",
@@ -2190,7 +2276,8 @@
       "ファームウェア",
       "無線更新"
     ],
-    "notes": "Matter対応デバイスがソフトウェアを自動更新する仕組みの受信側。ほぼすべての製品が内包しています。"
+    "notes": "Matter対応デバイスがソフトウェアを自動更新する仕組みの受信側。ほぼすべての製品が内包しています。",
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "ota-provider",
@@ -2208,7 +2295,8 @@
       "配信",
       "サーバー"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "secondary-network-interface",
@@ -2226,7 +2314,8 @@
       "Thread",
       "デュアル接続"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "joint-fabric-administrator",
@@ -2248,7 +2337,8 @@
       "連携",
       "v1.6正式"
     ],
-    "notes": "Joint Fabricへの参加は、機器のFabricの枠を1つしか使わない。各社のアプリが対応しているかは未確認（2026年10月時点）。"
+    "notes": "Joint Fabricへの参加は、機器のFabricの枠を1つしか使わない。各社のアプリが対応しているかは未確認（2026年10月時点）。",
+    "updatedAt": "2026-10-26"
   },
   {
     "id": "device-energy-management-dt",
@@ -2270,7 +2360,8 @@
       "仮想デバイス",
       "省エネ"
     ],
-    "notes": null
+    "notes": null,
+    "updatedAt": "2026-03-13"
   },
   {
     "id": "ambient-context-sensor",
@@ -2299,6 +2390,7 @@
       "湿度",
       "空気質"
     ],
-    "notes": "Matter 1.4で追加された複合環境センサーのデバイスタイプ。スマートホームの部屋の環境を包括的に監視するデバイスに使用される。"
+    "notes": "Matter 1.4で追加された複合環境センサーのデバイスタイプ。スマートホームの部屋の環境を包括的に監視するデバイスに使用される。",
+    "updatedAt": "2026-03-24"
   }
 ]

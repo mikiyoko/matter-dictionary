@@ -203,15 +203,16 @@ matter-dictionary/
 3. 新デバイスタイプを data/deviceTypes.json に追加
 4. 必要なら glossary.json に新用語を追加
 5. 既存クラスター/デバイスタイプに追加された feature・attribute・command も反映
+6. **中身を変えた項目は `updatedAt`（YYYY-MM-DD）をその日の日付にする**（詳細画面に「この項目の更新」として出る。変えていない項目の日付は動かさない）
 
 サイト表記の連動更新（仕様データを変えたら必ず確認）:
 - index.html トップの統計（デバイスタイプ数・クラスター数）→ **自動**（CLUSTERS.length / DEVICE_TYPES.length。編集不要）
 - about.html の統計カードのクラスター数 → **手動**（JA・EN の2か所）。デバイスタイプ数を増やした場合も同様に2か所
-- バージョンバッジ「Matter X.Y」→ **手動**: index.html / products.html の logo-badge
+- バージョンバッジ「Matter X.Y」→ **手動**: index.html / products.html の logo-badge、index.html の `SPEC_VERSION`（詳細画面の「仕様の版」）
 - about.html の「更新履歴」セクション（id="changelog"）に新バージョンを追記（JA・EN両方）
 - guide.html「Matterって何？」のバージョン記述（最新版の公開時期）→ 本文＋ translations-guide.js のキー＆英訳を揃えて更新
 
-6. ユーザーに確認 → GitHubにpush → GitHub Pagesに自動反映（§6: 確認なくpush禁止。描画に触れたら法6のローカル実描画確認も先に）
+7. ユーザーに確認 → GitHubにpush → GitHub Pagesに自動反映（§6: 確認なくpush禁止。描画に触れたら法6のローカル実描画確認も先に）
 
 ### 製品データを更新したいとき
 

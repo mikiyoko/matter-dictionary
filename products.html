@@ -518,6 +518,8 @@ var currentCat        = 'all';
 var currentTransport  = 'all';
 var currentMaker      = 'all';
 var currentDeviceType  = 'all';   // ?deviceType= パラメータで絞り込み（index.htmlからの遷移用）
+var currentCluster     = 'all';   // ?cluster= パラメータで絞り込み（index.htmlからの遷移用）
+var CLUSTER_MAP = {};             // clusterId（小文字）→ cluster object
 var currentJapanStatus = 'all';   // 'all' | 'active' | 'inactive'
 var searchQuery        = '';
 
@@ -536,6 +538,8 @@ function clearFilter(type) {
     currentDeviceType = 'all';
     var banner = document.getElementById('dt-filter-banner');
     if (banner) banner.remove();
+  } else if (type === 'cluster') {
+    currentCluster = 'all';
   } else if (type === 'maker') {
     currentMaker = 'all';
   } else if (type === 'cat') {
@@ -566,6 +570,7 @@ function clearAllFilters() {
   currentTransport    = 'all';
   currentDeviceType   = 'all';
   currentJapanStatus  = 'all';
+  currentCluster      = 'all';
   searchQuery         = '';
   var jpBtn = document.getElementById('jpFilterBtn');
   if (jpBtn) jpBtn.classList.remove('active');
@@ -588,6 +593,7 @@ function clearAllFilters() {
 function syncUrl() {
   var params = new URLSearchParams();
   if (currentDeviceType !== 'all') params.set('deviceType', currentDeviceType);
+  if (currentCluster !== 'all')    params.set('cluster', currentCluster);
   if (currentMaker !== 'all')      params.set('maker', currentMaker);
   if (currentCat    !== 'all')     params.set('cat', currentCat);
   if (currentTransport    !== 'all') params.set('t', currentTransport);
@@ -628,6 +634,10 @@ function getFiltered() {
       var dtIds = p.allDeviceTypeIds && p.allDeviceTypeIds.length ? p.allDeviceTypeIds : [p.primaryDeviceTypeId];
       if (dtIds.indexOf(currentDeviceType) < 0) return false;
     }
+    if (currentCluster !== 'all' && !(p.supportedClusters || []).some(function(s) {
+      var roles = s.roles && s.roles.length ? s.roles : [s.role];
+      return String(s.id).toLowerCase() === currentCluster && roles.indexOf('server') >= 0;
+    })) return false;
     if (currentJapanStatus !== 'all' && (p.japanStatus || 'unknown') !== currentJapanStatus) return false;
     if (q) {
       var hay = [p.nameJa||'', p.nameEn||'', p.maker||''].join(' ').toLowerCase();
@@ -642,7 +652,7 @@ function updateActiveFilterBar() {
   var bar = document.getElementById('activeFilterBar');
   var isActive = currentMaker !== 'all' || currentCat !== 'all'
     || currentTransport !== 'all' || searchQuery !== ''
-    || currentDeviceType !== 'all' || currentJapanStatus !== 'all';
+    || currentDeviceType !== 'all' || currentCluster !== 'all' || currentJapanStatus !== 'all';
 
   if (!isActive) {
     if (bar) bar.remove();
@@ -655,6 +665,11 @@ function updateActiveFilterBar() {
     var dtObj = DEVICE_TYPE_MAP[currentDeviceType];
     var dtName = dtObj ? (currentLang === 'ja' ? (dtObj.nameJa || dtObj.name) : dtObj.name) : currentDeviceType;
     tags.push({ html: dtName + ' <span style="font-family:\'Space Mono\',monospace;font-size:10px;opacity:.6">' + esc(currentDeviceType) + '</span>', type: 'deviceType' });
+  }
+  if (currentCluster !== 'all') {
+    var clObj = CLUSTER_MAP[currentCluster];
+    var clName = clObj ? (currentLang === 'ja' ? (clObj.nameJa || clObj.name) : clObj.name) : '';
+    tags.push({ html: esc(clName) + ' <span style="font-family:\'Space Mono\',monospace;font-size:10px;opacity:.6">' + esc(currentCluster) + '</span>', type: 'cluster' });
   }
   if (currentMaker      !== 'all') tags.push({ html: esc(currentMaker), type: 'maker' });
   if (currentCat        !== 'all') {
@@ -1120,7 +1135,8 @@ function applyLangUI(lang) {
 // ─── Init ─────────────────────────────────────────────────────
 Promise.all([
   fetch(PRODUCTS_API_URL).then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
-  fetch('data/deviceTypes.json').then(function(r){ return r.json(); }).catch(function(){ return []; })
+  fetch('data/deviceTypes.json').then(function(r){ return r.json(); }).catch(function(){ return []; }),
+  fetch('data/clusters.json').then(function(r){ return r.json(); }).catch(function(){ return []; })
 ]).then(function(results) {
   var products   = results[0];
   var deviceTypes = results[1];
@@ -1132,6 +1148,8 @@ Promise.all([
     var noPrefix = id.replace(/^0x/i, '');
     if (noPrefix !== id) DEVICE_TYPE_MAP[noPrefix] = dt;
   });
+
+  results[2].forEach(function(c) { CLUSTER_MAP[c.clusterId.toLowerCase()] = c; });
 
   ALL_PRODUCTS = products;
 
@@ -1157,6 +1175,8 @@ Promise.all([
     if (jpParam)     currentJapanStatus  = jpParam;
     if (qParam)      { searchQuery = qParam; document.getElementById('searchInput').value = qParam; }
     if (dtParam)     currentDeviceType   = dtParam;
+    var clParam = params.get('cluster');
+    if (clParam)     currentCluster      = clParam.toLowerCase();
   })();
 
   document.getElementById('btnJa').classList.toggle('active', currentLang === 'ja');

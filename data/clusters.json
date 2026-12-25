@@ -2,6 +2,7 @@
   {
     "id": "identify",
     "clusterId": "0x0003",
+    "updatedAt": "2026-03-13",
     "name": "Identify",
     "nameJa": "識別",
     "categories": [
@@ -43,6 +44,7 @@
   {
     "id": "groups",
     "clusterId": "0x0004",
+    "updatedAt": "2026-03-13",
     "name": "Groups",
     "nameJa": "グループ管理",
     "categories": [
@@ -81,6 +83,7 @@
   {
     "id": "scenes-management",
     "clusterId": "0x0062",
+    "updatedAt": "2026-03-13",
     "name": "Scenes Management",
     "nameJa": "シーン管理",
     "categories": [
@@ -126,6 +129,7 @@
   {
     "id": "on-off",
     "clusterId": "0x0006",
+    "updatedAt": "2026-03-13",
     "name": "On/Off",
     "nameJa": "オン/オフ",
     "categories": [
@@ -180,6 +184,7 @@
   {
     "id": "level-control",
     "clusterId": "0x0008",
+    "updatedAt": "2026-03-13",
     "name": "Level Control",
     "nameJa": "レベルコントロール",
     "categories": [
@@ -232,6 +237,7 @@
   {
     "id": "boolean-state",
     "clusterId": "0x0045",
+    "updatedAt": "2026-12-25",
     "name": "Boolean State",
     "nameJa": "ブール値状態",
     "categories": [
@@ -257,6 +263,7 @@
   {
     "id": "boolean-state-configuration",
     "clusterId": "0x0080",
+    "updatedAt": "2026-06-18",
     "name": "Boolean State Configuration",
     "nameJa": "ブール状態設定",
     "categories": [
@@ -298,6 +305,7 @@
   {
     "id": "mode-select",
     "clusterId": "0x0050",
+    "updatedAt": "2026-03-13",
     "name": "Mode Select",
     "nameJa": "モード選択",
     "categories": [
@@ -336,6 +344,7 @@
   {
     "id": "low-power",
     "clusterId": "0x0508",
+    "updatedAt": "2026-03-13",
     "name": "Low Power",
     "nameJa": "省電力モード",
     "categories": [
@@ -360,6 +369,7 @@
   {
     "id": "wake-on-lan",
     "clusterId": "0x0503",
+    "updatedAt": "2026-03-13",
     "name": "Wake On LAN",
     "nameJa": "Wake On LAN",
     "categories": [
@@ -390,6 +400,7 @@
   {
     "id": "switch",
     "clusterId": "0x003B",
+    "updatedAt": "2026-03-13",
     "name": "Switch",
     "nameJa": "スイッチ",
     "categories": [
@@ -429,6 +440,7 @@
   {
     "id": "operational-state",
     "clusterId": "0x0060",
+    "updatedAt": "2026-03-13",
     "name": "Operational State",
     "nameJa": "動作状態",
     "categories": [
@@ -485,6 +497,7 @@
   {
     "id": "messages",
     "clusterId": "0x0097",
+    "updatedAt": "2026-03-13",
     "name": "Messages",
     "nameJa": "メッセージ",
     "categories": [
@@ -526,6 +539,7 @@
   {
     "id": "service-area",
     "clusterId": "0x0150",
+    "updatedAt": "2026-03-13",
     "name": "Service Area",
     "nameJa": "サービスエリア",
     "categories": [
@@ -573,6 +587,7 @@
   {
     "id": "illuminance-measurement",
     "clusterId": "0x0400",
+    "updatedAt": "2026-03-13",
     "name": "Illuminance Measurement",
     "nameJa": "照度計測",
     "categories": [
@@ -602,6 +617,7 @@
   {
     "id": "temperature-measurement",
     "clusterId": "0x0402",
+    "updatedAt": "2026-03-13",
     "name": "Temperature Measurement",
     "nameJa": "温度計測",
     "categories": [
@@ -633,6 +649,7 @@
   {
     "id": "pressure-measurement",
     "clusterId": "0x0403",
+    "updatedAt": "2026-03-13",
     "name": "Pressure Measurement",
     "nameJa": "気圧計測",
     "categories": [
@@ -663,6 +680,7 @@
   {
     "id": "humidity-measurement",
     "clusterId": "0x0405",
+    "updatedAt": "2026-03-13",
     "name": "Relative Humidity Measurement",
     "nameJa": "湿度計測",
     "categories": [
@@ -689,6 +707,7 @@
   {
     "id": "occupancy-sensing",
     "clusterId": "0x0406",
+    "updatedAt": "2026-03-13",
     "name": "Occupancy Sensing",
     "nameJa": "在室検知（人感）",
     "categories": [
@@ -724,6 +743,7 @@
   {
     "id": "carbon-monoxide",
     "clusterId": "0x040C",
+    "updatedAt": "2026-03-13",
     "name": "Carbon Monoxide Concentration",
     "nameJa": "CO濃度計測",
     "categories": [
@@ -760,6 +780,7 @@
   {
     "id": "carbon-dioxide",
     "clusterId": "0x040D",
+    "updatedAt": "2026-03-13",
     "name": "Carbon Dioxide Concentration",
     "nameJa": "CO₂濃度計測",
     "categories": [
@@ -795,6 +816,7 @@
   {
     "id": "pm25-concentration",
     "clusterId": "0x042A",
+    "updatedAt": "2026-03-13",
     "name": "PM2.5 Concentration",
     "nameJa": "PM2.5濃度計測",
     "categories": [
@@ -829,6 +851,7 @@
   {
     "id": "air-quality",
     "clusterId": "0x005B",
+    "updatedAt": "2026-03-13",
     "name": "Air Quality",
     "nameJa": "空気質（総合評価）",
     "categories": [
@@ -860,6 +883,7 @@
   {
     "id": "smoke-co-alarm",
     "clusterId": "0x005C",
+    "updatedAt": "2026-06-18",
     "name": "Smoke CO Alarm",
     "nameJa": "煙・CO警報",
     "categories": [
@@ -911,6 +935,7 @@
   {
     "id": "flow-measurement",
     "clusterId": "0x0404",
+    "updatedAt": "2026-03-13",
     "name": "Flow Measurement",
     "nameJa": "流量計測",
     "categories": [
@@ -940,6 +965,7 @@
   {
     "id": "electrical-power-measurement",
     "clusterId": "0x0090",
+    "updatedAt": "2026-03-13",
     "name": "Electrical Power Measurement",
     "nameJa": "電力計測",
     "categories": [
@@ -979,6 +1005,7 @@
   {
     "id": "electrical-energy-measurement",
     "clusterId": "0x0091",
+    "updatedAt": "2026-03-13",
     "name": "Electrical Energy Measurement",
     "nameJa": "電力量計測",
     "categories": [
@@ -1015,6 +1042,7 @@
   {
     "id": "power-topology",
     "clusterId": "0x009C",
+    "updatedAt": "2026-03-13",
     "name": "Power Topology",
     "nameJa": "電力トポロジー",
     "categories": [
@@ -1048,6 +1076,7 @@
   {
     "id": "color-control",
     "clusterId": "0x0300",
+    "updatedAt": "2026-03-13",
     "name": "Color Control",
     "nameJa": "カラーコントロール",
     "categories": [
@@ -1111,6 +1140,7 @@
   {
     "id": "pump-configuration",
     "clusterId": "0x0200",
+    "updatedAt": "2026-03-13",
     "name": "Pump Configuration and Control",
     "nameJa": "ポンプ設定・制御",
     "categories": [
@@ -1151,6 +1181,7 @@
   {
     "id": "thermostat",
     "clusterId": "0x0201",
+    "updatedAt": "2026-06-18",
     "name": "Thermostat",
     "nameJa": "サーモスタット",
     "categories": [
@@ -1225,6 +1256,7 @@
   {
     "id": "fan-control",
     "clusterId": "0x0202",
+    "updatedAt": "2026-03-13",
     "name": "Fan Control",
     "nameJa": "ファンコントロール",
     "categories": [
@@ -1271,6 +1303,7 @@
   {
     "id": "thermostat-ui-configuration",
     "clusterId": "0x0204",
+    "updatedAt": "2026-03-13",
     "name": "Thermostat User Interface Configuration",
     "nameJa": "サーモスタットUI設定",
     "categories": [
@@ -1299,6 +1332,7 @@
   {
     "id": "door-lock",
     "clusterId": "0x0101",
+    "updatedAt": "2026-03-13",
     "name": "Door Lock",
     "nameJa": "ドアロック",
     "categories": [
@@ -1365,6 +1399,7 @@
   {
     "id": "window-covering",
     "clusterId": "0x0102",
+    "updatedAt": "2026-03-13",
     "name": "Window Covering",
     "nameJa": "電動ブラインド制御",
     "categories": [
@@ -1417,6 +1452,7 @@
   {
     "id": "closure-control",
     "clusterId": "0x0104",
+    "updatedAt": "2026-03-13",
     "name": "Closure Control",
     "nameJa": "クロージャー制御",
     "categories": [
@@ -1466,6 +1502,7 @@
   {
     "id": "closure-dimension",
     "clusterId": "0x0105",
+    "updatedAt": "2026-03-13",
     "name": "Closure Dimension",
     "nameJa": "クロージャー寸法",
     "categories": [
@@ -1494,6 +1531,7 @@
   {
     "id": "media-playback",
     "clusterId": "0x0506",
+    "updatedAt": "2026-03-13",
     "name": "Media Playback",
     "nameJa": "メディア再生",
     "categories": [
@@ -1546,6 +1584,7 @@
   {
     "id": "channel",
     "clusterId": "0x0504",
+    "updatedAt": "2026-03-13",
     "name": "Channel",
     "nameJa": "チャンネル管理",
     "categories": [
@@ -1591,6 +1630,7 @@
   {
     "id": "target-navigator",
     "clusterId": "0x0505",
+    "updatedAt": "2026-03-13",
     "name": "Target Navigator",
     "nameJa": "ターゲットナビゲーター",
     "categories": [
@@ -1624,6 +1664,7 @@
   {
     "id": "media-input",
     "clusterId": "0x0507",
+    "updatedAt": "2026-03-13",
     "name": "Media Input",
     "nameJa": "メディア入力",
     "categories": [
@@ -1668,6 +1709,7 @@
   {
     "id": "keypad-input",
     "clusterId": "0x0509",
+    "updatedAt": "2026-03-13",
     "name": "Keypad Input",
     "nameJa": "キーパッド入力",
     "categories": [
@@ -1697,6 +1739,7 @@
   {
     "id": "account-login",
     "clusterId": "0x050E",
+    "updatedAt": "2026-03-13",
     "name": "Account Login",
     "nameJa": "アカウントログイン",
     "categories": [
@@ -1730,6 +1773,7 @@
   {
     "id": "content-control",
     "clusterId": "0x050F",
+    "updatedAt": "2026-03-13",
     "name": "Content Control",
     "nameJa": "コンテンツ制御",
     "categories": [
@@ -1773,6 +1817,7 @@
   {
     "id": "content-launcher",
     "clusterId": "0x050A",
+    "updatedAt": "2026-03-13",
     "name": "Content Launcher",
     "nameJa": "コンテンツランチャー",
     "categories": [
@@ -1814,6 +1859,7 @@
   {
     "id": "audio-output",
     "clusterId": "0x050B",
+    "updatedAt": "2026-03-13",
     "name": "Audio Output",
     "nameJa": "音声出力",
     "categories": [
@@ -1854,6 +1900,7 @@
   {
     "id": "application-launcher",
     "clusterId": "0x050C",
+    "updatedAt": "2026-03-13",
     "name": "Application Launcher",
     "nameJa": "アプリランチャー",
     "categories": [
@@ -1899,6 +1946,7 @@
   {
     "id": "application-basic",
     "clusterId": "0x050D",
+    "updatedAt": "2026-03-13",
     "name": "Application Basic",
     "nameJa": "アプリ基本情報",
     "categories": [
@@ -1932,6 +1980,7 @@
   {
     "id": "rvc-run-mode",
     "clusterId": "0x0054",
+    "updatedAt": "2026-03-13",
     "name": "RVC Run Mode",
     "nameJa": "ロボット掃除機動作モード",
     "categories": [
@@ -1965,6 +2014,7 @@
   {
     "id": "rvc-clean-mode",
     "clusterId": "0x0055",
+    "updatedAt": "2026-03-13",
     "name": "RVC Clean Mode",
     "nameJa": "ロボット掃除機清掃モード",
     "categories": [
@@ -1999,6 +2049,7 @@
   {
     "id": "rvc-operational-state",
     "clusterId": "0x0061",
+    "updatedAt": "2026-03-13",
     "name": "RVC Operational State",
     "nameJa": "ロボット掃除機動作状態",
     "categories": [
@@ -2037,6 +2088,7 @@
   {
     "id": "laundry-washer-mode",
     "clusterId": "0x0051",
+    "updatedAt": "2026-03-13",
     "name": "Laundry Washer Mode",
     "nameJa": "洗濯機モード",
     "categories": [
@@ -2070,6 +2122,7 @@
   {
     "id": "laundry-washer-controls",
     "clusterId": "0x0053",
+    "updatedAt": "2026-03-13",
     "name": "Laundry Washer Controls",
     "nameJa": "洗濯機制御",
     "categories": [
@@ -2107,6 +2160,7 @@
   {
     "id": "dishwasher-mode",
     "clusterId": "0x0059",
+    "updatedAt": "2026-03-13",
     "name": "Dishwasher Mode",
     "nameJa": "食洗機モード",
     "categories": [
@@ -2140,6 +2194,7 @@
   {
     "id": "dishwasher-alarm",
     "clusterId": "0x005D",
+    "updatedAt": "2026-03-13",
     "name": "Dishwasher Alarm",
     "nameJa": "食洗機アラーム",
     "categories": [
@@ -2182,6 +2237,7 @@
   {
     "id": "laundry-dryer-controls",
     "clusterId": "0x004A",
+    "updatedAt": "2026-03-13",
     "name": "Laundry Dryer Controls",
     "nameJa": "乾燥機制御",
     "categories": [
@@ -2210,6 +2266,7 @@
   {
     "id": "oven-cavity-operational-state",
     "clusterId": "0x0048",
+    "updatedAt": "2026-03-13",
     "name": "Oven Cavity Operational State",
     "nameJa": "オーブン庫内動作状態",
     "categories": [
@@ -2240,6 +2297,7 @@
   {
     "id": "oven-mode",
     "clusterId": "0x0049",
+    "updatedAt": "2026-03-13",
     "name": "Oven Mode",
     "nameJa": "オーブンモード",
     "categories": [
@@ -2275,6 +2333,7 @@
   {
     "id": "microwave-oven-mode",
     "clusterId": "0x005E",
+    "updatedAt": "2026-03-13",
     "name": "Microwave Oven Mode",
     "nameJa": "電子レンジモード",
     "categories": [
@@ -2309,6 +2368,7 @@
   {
     "id": "microwave-oven-control",
     "clusterId": "0x005F",
+    "updatedAt": "2026-03-13",
     "name": "Microwave Oven Control",
     "nameJa": "電子レンジ制御",
     "categories": [
@@ -2360,6 +2420,7 @@
   {
     "id": "refrigerator-tcc-mode",
     "clusterId": "0x0052",
+    "updatedAt": "2026-03-13",
     "name": "Refrigerator And TCC Mode",
     "nameJa": "冷蔵庫・温度管理庫モード",
     "categories": [
@@ -2397,6 +2458,7 @@
   {
     "id": "temperature-control",
     "clusterId": "0x0056",
+    "updatedAt": "2026-03-13",
     "name": "Temperature Control",
     "nameJa": "温度制御（家電用）",
     "categories": [
@@ -2440,6 +2502,7 @@
   {
     "id": "device-energy-management",
     "clusterId": "0x0098",
+    "updatedAt": "2026-03-13",
     "name": "Device Energy Management",
     "nameJa": "デバイスエネルギー管理",
     "categories": [
@@ -2493,6 +2556,7 @@
   {
     "id": "energy-evse",
     "clusterId": "0x0099",
+    "updatedAt": "2026-03-13",
     "name": "Energy EVSE",
     "nameJa": "EV充電器制御",
     "categories": [
@@ -2543,6 +2607,7 @@
   {
     "id": "energy-evse-mode",
     "clusterId": "0x009D",
+    "updatedAt": "2026-03-13",
     "name": "Energy EVSE Mode",
     "nameJa": "EV充電器モード",
     "categories": [
@@ -2577,6 +2642,7 @@
   {
     "id": "energy-preference",
     "clusterId": "0x009B",
+    "updatedAt": "2026-03-13",
     "name": "Energy Preference",
     "nameJa": "エネルギー優先設定",
     "categories": [
@@ -2615,6 +2681,7 @@
   {
     "id": "water-heater-management",
     "clusterId": "0x0094",
+    "updatedAt": "2026-03-13",
     "name": "Water Heater Management",
     "nameJa": "給湯器管理",
     "categories": [
@@ -2666,6 +2733,7 @@
   {
     "id": "water-heater-mode",
     "clusterId": "0x009E",
+    "updatedAt": "2026-03-13",
     "name": "Water Heater Mode",
     "nameJa": "給湯器モード",
     "categories": [
@@ -2700,6 +2768,7 @@
   {
     "id": "electrical-grid-conditions",
     "clusterId": "0x00A0",
+    "updatedAt": "2026-03-13",
     "name": "Electrical Grid Conditions",
     "nameJa": "電力グリッド状態",
     "categories": [
@@ -2729,6 +2798,7 @@
   {
     "id": "commodity-metering",
     "clusterId": "0x0B07",
+    "updatedAt": "2026-03-13",
     "name": "Commodity Metering",
     "nameJa": "計量メタリング",
     "categories": [
@@ -2759,6 +2829,7 @@
   {
     "id": "zone-management",
     "clusterId": "0x0550",
+    "updatedAt": "2026-03-24",
     "name": "Zone Management",
     "nameJa": "ゾーン管理",
     "categories": [
@@ -2807,6 +2878,7 @@
   {
     "id": "thread-border-router-management",
     "clusterId": "0x0452",
+    "updatedAt": "2026-03-13",
     "name": "Thread Border Router Management",
     "nameJa": "Threadボーダールーター管理",
     "categories": [
@@ -2844,6 +2916,7 @@
   {
     "id": "thread-network-directory",
     "clusterId": "0x0453",
+    "updatedAt": "2026-03-13",
     "name": "Thread Network Directory",
     "nameJa": "Threadネットワーク一覧",
     "categories": [
@@ -2881,6 +2954,7 @@
   {
     "id": "camera-av-stream",
     "clusterId": "0x0551",
+    "updatedAt": "2026-03-13",
     "name": "Camera AV Stream Management",
     "nameJa": "カメラ映像・音声管理",
     "categories": [
@@ -2937,6 +3011,7 @@
   {
     "id": "camera-av-settings",
     "clusterId": "0x0552",
+    "updatedAt": "2026-03-13",
     "name": "Camera AV Settings User-Level Management",
     "nameJa": "カメラユーザー設定",
     "categories": [
@@ -2983,6 +3058,7 @@
   {
     "id": "webrtc-transport",
     "clusterId": "0x0553",
+    "updatedAt": "2026-03-13",
     "name": "WebRTC Transport Provider",
     "nameJa": "WebRTC映像配信（カメラ側）",
     "categories": [
@@ -3017,6 +3093,7 @@
   {
     "id": "webrtc-transport-requestor",
     "clusterId": "0x0554",
+    "updatedAt": "2026-03-13",
     "name": "WebRTC Transport Requestor",
     "nameJa": "WebRTC映像受信（視聴側）",
     "categories": [
@@ -3051,6 +3128,7 @@
   {
     "id": "push-av-stream-transport",
     "clusterId": "0x0555",
+    "updatedAt": "2026-03-13",
     "name": "Push AV Stream Transport",
     "nameJa": "プッシュ型映像配信",
     "categories": [
@@ -3091,6 +3169,7 @@
   {
     "id": "chime-cluster",
     "clusterId": "0x0556",
+    "updatedAt": "2026-03-13",
     "name": "Chime",
     "nameJa": "チャイム",
     "categories": [
@@ -3129,6 +3208,7 @@
   {
     "id": "valve-configuration",
     "clusterId": "0x0081",
+    "updatedAt": "2026-03-13",
     "name": "Valve Configuration and Control",
     "nameJa": "バルブ設定・制御",
     "categories": [
@@ -3174,6 +3254,7 @@
   {
     "id": "content-app-observer",
     "clusterId": "0x0510",
+    "updatedAt": "2026-03-13",
     "name": "Content App Observer",
     "nameJa": "コンテンツアプリ監視",
     "categories": [
@@ -3197,6 +3278,7 @@
   {
     "id": "hepa-filter-monitoring",
     "clusterId": "0x0071",
+    "updatedAt": "2026-03-13",
     "name": "HEPA Filter Monitoring",
     "nameJa": "HEPAフィルター監視",
     "categories": [
@@ -3232,6 +3314,7 @@
   {
     "id": "activated-carbon-filter-monitoring",
     "clusterId": "0x0072",
+    "updatedAt": "2026-03-13",
     "name": "Activated Carbon Filter Monitoring",
     "nameJa": "活性炭フィルター監視",
     "categories": [
@@ -3267,6 +3350,7 @@
   {
     "id": "soil-measurement",
     "clusterId": "0x0430",
+    "updatedAt": "2026-03-13",
     "name": "Soil Measurement",
     "nameJa": "土壌計測",
     "categories": [
@@ -3297,6 +3381,7 @@
   {
     "id": "no2-concentration",
     "clusterId": "0x0413",
+    "updatedAt": "2026-03-13",
     "name": "Nitrogen Dioxide Concentration Measurement",
     "nameJa": "二酸化窒素濃度計測",
     "categories": [
@@ -3326,6 +3411,7 @@
   {
     "id": "ozone-concentration",
     "clusterId": "0x0415",
+    "updatedAt": "2026-03-13",
     "name": "Ozone Concentration Measurement",
     "nameJa": "オゾン濃度計測",
     "categories": [
@@ -3355,6 +3441,7 @@
   {
     "id": "formaldehyde-concentration",
     "clusterId": "0x042B",
+    "updatedAt": "2026-03-13",
     "name": "Formaldehyde Concentration Measurement",
     "nameJa": "ホルムアルデヒド濃度計測",
     "categories": [
@@ -3385,6 +3472,7 @@
   {
     "id": "pm1-concentration",
     "clusterId": "0x042C",
+    "updatedAt": "2026-03-13",
     "name": "PM1 Concentration Measurement",
     "nameJa": "PM1濃度計測",
     "categories": [
@@ -3414,6 +3502,7 @@
   {
     "id": "pm10-concentration",
     "clusterId": "0x042D",
+    "updatedAt": "2026-03-13",
     "name": "PM10 Concentration Measurement",
     "nameJa": "PM10濃度計測",
     "categories": [
@@ -3443,6 +3532,7 @@
   {
     "id": "tvoc-concentration",
     "clusterId": "0x042E",
+    "updatedAt": "2026-03-13",
     "name": "Total Volatile Organic Compounds Concentration Measurement",
     "nameJa": "総VOC濃度計測",
     "categories": [
@@ -3473,6 +3563,7 @@
   {
     "id": "radon-concentration",
     "clusterId": "0x042F",
+    "updatedAt": "2026-03-13",
     "name": "Radon Concentration Measurement",
     "nameJa": "ラドン濃度計測",
     "categories": [
@@ -3502,6 +3593,7 @@
   {
     "id": "wifi-network-management",
     "clusterId": "0x0451",
+    "updatedAt": "2026-03-13",
     "name": "Wi-Fi Network Management",
     "nameJa": "Wi-Fiネットワーク管理",
     "categories": [
@@ -3536,6 +3628,7 @@
   {
     "id": "commodity-price",
     "clusterId": "0x0095",
+    "updatedAt": "2026-03-13",
     "name": "Commodity Price",
     "nameJa": "コモディティ価格情報",
     "categories": [
@@ -3571,6 +3664,7 @@
   {
     "id": "commodity-tariff",
     "clusterId": "0x0700",
+    "updatedAt": "2026-03-13",
     "name": "Commodity Tariff",
     "nameJa": "エネルギー料金体系",
     "categories": [
@@ -3601,6 +3695,7 @@
   {
     "id": "meter-identification",
     "clusterId": "0x0B06",
+    "updatedAt": "2026-03-13",
     "name": "Meter Identification",
     "nameJa": "メーター識別情報",
     "categories": [
@@ -3634,6 +3729,7 @@
   {
     "id": "device-energy-management-mode",
     "clusterId": "0x009F",
+    "updatedAt": "2026-03-13",
     "name": "Device Energy Management Mode",
     "nameJa": "デバイスエネルギー管理モード",
     "categories": [
@@ -3669,6 +3765,7 @@
   {
     "id": "descriptor",
     "clusterId": "0x001D",
+    "updatedAt": "2026-03-24",
     "name": "Descriptor",
     "nameJa": "デスクリプター",
     "categories": [
@@ -3705,6 +3802,7 @@
   {
     "id": "binding",
     "clusterId": "0x001E",
+    "updatedAt": "2026-03-24",
     "name": "Binding",
     "nameJa": "バインディング",
     "categories": [
@@ -3729,6 +3827,7 @@
   {
     "id": "access-control",
     "clusterId": "0x001F",
+    "updatedAt": "2026-03-24",
     "name": "Access Control",
     "nameJa": "アクセス制御",
     "categories": [
@@ -3766,6 +3865,7 @@
   {
     "id": "actions",
     "clusterId": "0x0025",
+    "updatedAt": "2026-03-24",
     "name": "Actions",
     "nameJa": "アクション",
     "categories": [
@@ -3807,6 +3907,7 @@
   {
     "id": "basic-information",
     "clusterId": "0x0028",
+    "updatedAt": "2026-03-24",
     "name": "Basic Information",
     "nameJa": "基本情報",
     "categories": [
@@ -3860,6 +3961,7 @@
   {
     "id": "ota-provider",
     "clusterId": "0x0029",
+    "updatedAt": "2026-03-24",
     "name": "OTA Software Update Provider",
     "nameJa": "OTAソフトウェア更新プロバイダー",
     "categories": [
@@ -3892,6 +3994,7 @@
   {
     "id": "ota-requestor",
     "clusterId": "0x002A",
+    "updatedAt": "2026-03-24",
     "name": "OTA Software Update Requestor",
     "nameJa": "OTAソフトウェア更新リクエスター",
     "categories": [
@@ -3929,6 +4032,7 @@
   {
     "id": "localization-configuration",
     "clusterId": "0x002B",
+    "updatedAt": "2026-03-24",
     "name": "Localization Configuration",
     "nameJa": "ローカライゼーション設定",
     "categories": [
@@ -3956,6 +4060,7 @@
   {
     "id": "time-format-localization",
     "clusterId": "0x002C",
+    "updatedAt": "2026-03-24",
     "name": "Time Format Localization",
     "nameJa": "時刻フォーマット設定",
     "categories": [
@@ -3987,6 +4092,7 @@
   {
     "id": "unit-localization",
     "clusterId": "0x002D",
+    "updatedAt": "2026-03-24",
     "name": "Unit Localization",
     "nameJa": "単位設定",
     "categories": [
@@ -4010,6 +4116,7 @@
   {
     "id": "power-source-configuration",
     "clusterId": "0x002E",
+    "updatedAt": "2026-03-24",
     "name": "Power Source Configuration",
     "nameJa": "電源構成",
     "categories": [
@@ -4034,6 +4141,7 @@
   {
     "id": "power-source",
     "clusterId": "0x002F",
+    "updatedAt": "2026-03-24",
     "name": "Power Source",
     "nameJa": "電源",
     "categories": [
@@ -4079,6 +4187,7 @@
   {
     "id": "general-commissioning",
     "clusterId": "0x0030",
+    "updatedAt": "2026-03-24",
     "name": "General Commissioning",
     "nameJa": "一般コミッショニング",
     "categories": [
@@ -4128,6 +4237,7 @@
   {
     "id": "network-commissioning",
     "clusterId": "0x0031",
+    "updatedAt": "2026-03-24",
     "name": "Network Commissioning",
     "nameJa": "ネットワークコミッショニング",
     "categories": [
@@ -4187,6 +4297,7 @@
   {
     "id": "diagnostic-logs",
     "clusterId": "0x0032",
+    "updatedAt": "2026-03-24",
     "name": "Diagnostic Logs",
     "nameJa": "診断ログ",
     "categories": [
@@ -4211,6 +4322,7 @@
   {
     "id": "general-diagnostics",
     "clusterId": "0x0033",
+    "updatedAt": "2026-03-24",
     "name": "General Diagnostics",
     "nameJa": "一般診断",
     "categories": [
@@ -4261,6 +4373,7 @@
   {
     "id": "software-diagnostics",
     "clusterId": "0x0034",
+    "updatedAt": "2026-03-24",
     "name": "Software Diagnostics",
     "nameJa": "ソフトウェア診断",
     "categories": [
@@ -4300,6 +4413,7 @@
   {
     "id": "thread-network-diagnostics",
     "clusterId": "0x0035",
+    "updatedAt": "2026-03-24",
     "name": "Thread Network Diagnostics",
     "nameJa": "Threadネットワーク診断",
     "categories": [
@@ -4355,6 +4469,7 @@
   {
     "id": "wifi-network-diagnostics",
     "clusterId": "0x0036",
+    "updatedAt": "2026-03-24",
     "name": "Wi-Fi Network Diagnostics",
     "nameJa": "Wi-Fiネットワーク診断",
     "categories": [
@@ -4404,6 +4519,7 @@
   {
     "id": "ethernet-network-diagnostics",
     "clusterId": "0x0037",
+    "updatedAt": "2026-03-24",
     "name": "Ethernet Network Diagnostics",
     "nameJa": "イーサネットネットワーク診断",
     "categories": [
@@ -4449,6 +4565,7 @@
   {
     "id": "time-synchronization",
     "clusterId": "0x0038",
+    "updatedAt": "2026-03-24",
     "name": "Time Synchronization",
     "nameJa": "時刻同期",
     "categories": [
@@ -4503,6 +4620,7 @@
   {
     "id": "bridged-device-basic-information",
     "clusterId": "0x0039",
+    "updatedAt": "2026-03-24",
     "name": "Bridged Device Basic Information",
     "nameJa": "ブリッジデバイス基本情報",
     "categories": [
@@ -4543,6 +4661,7 @@
   {
     "id": "administrator-commissioning",
     "clusterId": "0x003C",
+    "updatedAt": "2026-03-24",
     "name": "Administrator Commissioning",
     "nameJa": "管理者コミッショニング",
     "categories": [
@@ -4592,6 +4711,7 @@
   {
     "id": "operational-credentials",
     "clusterId": "0x003E",
+    "updatedAt": "2026-03-24",
     "name": "Operational Credentials",
     "nameJa": "運用クレデンシャル",
     "categories": [
@@ -4663,6 +4783,7 @@
   {
     "id": "group-key-management",
     "clusterId": "0x003F",
+    "updatedAt": "2026-03-24",
     "name": "Group Key Management",
     "nameJa": "グループキー管理",
     "categories": [
@@ -4719,6 +4840,7 @@
   {
     "id": "fixed-label",
     "clusterId": "0x0040",
+    "updatedAt": "2026-03-24",
     "name": "Fixed Label",
     "nameJa": "固定ラベル",
     "categories": [
@@ -4743,6 +4865,7 @@
   {
     "id": "user-label",
     "clusterId": "0x0041",
+    "updatedAt": "2026-03-24",
     "name": "User Label",
     "nameJa": "ユーザーラベル",
     "categories": [
@@ -4767,6 +4890,7 @@
   {
     "id": "icd-management",
     "clusterId": "0x0046",
+    "updatedAt": "2026-03-24",
     "name": "ICD Management",
     "nameJa": "ICDマネジメント",
     "categories": [
@@ -4830,6 +4954,7 @@
   {
     "id": "refrigerator-alarm",
     "clusterId": "0x0057",
+    "updatedAt": "2026-03-24",
     "name": "Refrigerator Alarm",
     "nameJa": "冷蔵庫アラーム",
     "categories": [
@@ -4862,6 +4987,7 @@
   {
     "id": "water-tank-level-monitoring",
     "clusterId": "0x0079",
+    "updatedAt": "2026-03-24",
     "name": "Water Tank Level Monitoring",
     "nameJa": "水タンクレベル監視",
     "categories": [
@@ -4895,6 +5021,7 @@
   {
     "id": "ecosystem-information",
     "clusterId": "0x0750",
+    "updatedAt": "2026-03-24",
     "name": "Ecosystem Information",
     "nameJa": "エコシステム情報",
     "categories": [
@@ -4924,6 +5051,7 @@
   {
     "id": "commissioner-control",
     "clusterId": "0x0751",
+    "updatedAt": "2026-03-24",
     "name": "Commissioner Control",
     "nameJa": "コミッショナー制御",
     "categories": [
@@ -4951,6 +5079,7 @@
   {
     "id": "joint-fabric-datastore",
     "clusterId": "0x0752",
+    "updatedAt": "2026-10-26",
     "name": "Joint Fabric Datastore",
     "nameJa": "ジョイントFabricデータストア",
     "categories": [
@@ -5005,6 +5134,7 @@
   {
     "id": "joint-fabric-administrator",
     "clusterId": "0x0753",
+    "updatedAt": "2026-10-26",
     "name": "Joint Fabric Administrator",
     "nameJa": "ジョイントFabric管理者（クラスター）",
     "categories": [
@@ -5034,6 +5164,7 @@
   {
     "id": "tls-certificate-management",
     "clusterId": "0x0801",
+    "updatedAt": "2026-03-24",
     "name": "TLS Certificate Management",
     "nameJa": "TLS証明書管理",
     "categories": [
@@ -5080,6 +5211,7 @@
   {
     "id": "tls-client-management",
     "clusterId": "0x0802",
+    "updatedAt": "2026-03-24",
     "name": "TLS Client Management",
     "nameJa": "TLSクライアント管理",
     "categories": [
@@ -5122,6 +5254,7 @@
   {
     "id": "groupcast",
     "clusterId": "0x0065",
+    "updatedAt": "2026-06-18",
     "name": "Groupcast",
     "nameJa": "グループキャスト",
     "categories": ["network"],
@@ -5141,6 +5274,7 @@
   {
     "id": "temperature-alarm",
     "clusterId": "0x0064",
+    "updatedAt": "2026-06-18",
     "name": "Temperature Alarm",
     "nameJa": "温度アラーム",
     "categories": ["hvac"],
@@ -5159,6 +5293,7 @@
   {
     "id": "ambient-context-sensing",
     "clusterId": "0x0431",
+    "updatedAt": "2026-06-18",
     "name": "Ambient Context Sensing",
     "nameJa": "環境コンテキストセンシング",
     "categories": ["sensor"],
